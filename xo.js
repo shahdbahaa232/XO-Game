@@ -68,7 +68,7 @@ function checkDraw(){
     }
     if(full){
         title.innerHTML = 'The two teams are equal';
-         setInterval(function(){ title.innerHTML+='.'},1000)
+        setInterval(function(){ title.innerHTML+='.'},1000)
         setTimeout(function(){ location.reload(); }, 4000);
     }
 }
